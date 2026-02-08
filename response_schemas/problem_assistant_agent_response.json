@@ -1,0 +1,52 @@
+{
+  "agent_name": "Problem Assistant Agent",
+  "agent_id": "69883189e270496b8ccd30be",
+  "agent_purpose": "Analyzes problem reports with images to categorize issues, suggest tags, assess severity, and validate solutions",
+  "description": "Schema for Problem Assistant Agent responses. Supports two analysis types: problem_report (categorization and severity assessment) and solution_validation (quality scoring and feedback)",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "relevance": "string",
+      "qualityScore": "number",
+      "suggestions": "string",
+      "isApproved": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "analysis_type": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "relevance": "high",
+      "qualityScore": 9,
+      "suggestions": "The proposed solution is highly relevant, detailing both the method (asphalt filling and compaction) and a concrete next step (coordinating with public works and scheduling). For further improvement, clarify the follow-up plan to ensure the repair is monitored for durability and address any public communication if lane closures or disruptions will occur.",
+      "isApproved": true
+    },
+    "metadata": {
+      "agent_name": "Problem Assistant Agent",
+      "timestamp": "2024-06-09T10:16:08Z",
+      "analysis_type": "solution_validation"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T06:48:52.536770",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "relevance": "high",
+      "qualityScore": 9,
+      "suggestions": "The proposed solution is highly relevant, detailing both the method (asphalt filling and compaction) and a concrete next step (coordinating with public works and scheduling). For further improvement, clarify the follow-up plan to ensure the repair is monitored for durability and address any public communication if lane closures or disruptions will occur.",
+      "isApproved": true
+    },
+    "metadata": {
+      "agent_name": "Problem Assistant Agent",
+      "timestamp": "2024-06-09T10:16:08Z",
+      "analysis_type": "solution_validation"
+    }
+  },
+  "test_passed": true
+}

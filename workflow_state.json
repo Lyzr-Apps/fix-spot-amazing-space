@@ -1,0 +1,31 @@
+{
+  "workflow_name": "LocalFix Community Problem Solver",
+  "pattern": "Single Agent",
+  "agents": [
+    {
+      "agent_id": "69883189e270496b8ccd30be",
+      "name": "Problem Assistant Agent",
+      "type": "Single",
+      "description": "Analyzes uploaded problem descriptions and images to auto-categorize issues (infrastructure, sanitation, safety, etc.), suggest relevant tags, assess severity level, and validate solution relevance when community members suggest fixes",
+      "node_id": "problem_assistant_agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": [
+        "Vision analysis for problem images",
+        "Problem categorization",
+        "Tag suggestion",
+        "Severity assessment",
+        "Solution validation",
+        "Quality scoring"
+      ],
+      "triggers": [
+        "Analyze Problem on Report Screen",
+        "Submit Solution on Problem Detail"
+      ]
+    }
+  ],
+  "created_at": "2026-02-08T00:00:00Z",
+  "status": "completed"
+}

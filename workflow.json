@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Problem Report Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "problem_assistant_agent",
+      "type": "Agent",
+      "label": "Problem Assistant Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69883189e270496b8ccd30be"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "problem_assistant_agent"
+    },
+    {
+      "source": "problem_assistant_agent",
+      "target": "output_node"
+    }
+  ]
+}
